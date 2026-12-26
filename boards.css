@@ -1,0 +1,63 @@
+/* WARLORD 0.19.3 communication desk overrides. Base styles are in the planner. */
+.status18{background:#0d2133;border:1px solid #2b475c;border-radius:8px;padding:9px 13px;margin:8px 0 10px}
+.status18>small,.tools18 small{color:#92dcff!important;letter-spacing:.04em}
+.status18>div,.tags18,.tools18{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.status18>div:first-of-type,.tools18{justify-content:space-between}
+.status18>div:first-of-type span{display:flex;gap:8px;align-items:center;color:#bdd2e2;font-size:12px}
+.status18>div:first-of-type b{font-size:17px;color:white;font-variant-numeric:tabular-nums}
+.status18 .raised18 b{color:#ffcb77!important}
+.tags18{margin:6px 0;font-size:12px;font-variant-numeric:tabular-nums}
+.tags18>span{padding:4px 8px;border-radius:4px;background:#282c2e;color:#ffe0a2;border:1px solid #685841}
+.tags18>span.time18{color:#b4edff;background:#103047;border-color:#376483}
+.tags18>span.hot18{color:#ffb4a1;background:#3a2326;border-color:#824443}
+.tags18>span.ok18{color:#a1efc9;background:#123235;border-color:#287060}
+.tools18{margin:5px 0}.tools18 button{font-size:12px!important;color:#93e5ff!important}
+.vital18 iframe{width:100%;height:207px;border:none;border-radius:6px;margin-top:5px}
+.vital18 [hidden]{display:none!important}.vital18 p,.side15 .help18{font-size:12px;line-height:1.45;color:#bfd0de}
+#lost18{color:#ffd590;padding:8px}
+.reports15 button[data-board-report="12"],.reports15 button[data-board-report="13"]{color:#ffc984!important;border-color:#70543b!important}
+.reports15 button[data-board-report="14"]{color:#a2e8c1!important}
+.desk15 .feed15>div{overflow-wrap:anywhere;align-items:start}
+.desk15 .feed15>div:first-child{color:#ccf7ff;background:#143349}
+.desk15 .status18>div.tags18{justify-content:flex-start}.desk15 .status18>div.tags18 span{font-size:12px;gap:3px}.desk15 .status18>div.tags18 b{font-size:12px}.desk15 .status18>small{display:inline}.desk15 .status18{overflow-wrap:anywhere}
+#mission12.active15 {max-width:1640px; margin:auto; background:#0a1725; min-height:calc(100vh - 60px)}
+#mission12 .desk15 small {display:block}
+#mission12 .desk15 .strip15 small,.desk15 .assignment15 small {display:inline}
+#mission12 .ops15 strong b {font-weight:700}
+#mission12 .active14 {border-left:3px solid #baf47b}
+#mission12 .bio15>small {margin-top:8px}
+#mission12 .bar14 {flex-wrap:wrap}
+#mission12 .desk15 .stats15 progress {display:block;width:100%;margin-top:5px;height:5px;border:0;accent-color:#79d7ff}
+#mission12 .desk15 .stats15>div:first-child progress {accent-color:#82ebbb}
+#mission12 .desk15 .biohead15 h2 {margin:2px 0}
+#mission12 .desk15 .person15 .pick15 {cursor:pointer}
+#mission12 .desk15 .person15 .pick15>span {min-width:0;white-space:normal;overflow-wrap:anywhere}
+#mission12 .desk15 .roll15 {color:#ebf3fa}
+#mission12 .desk15 .dot14 {display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:7px;background:#627b90;vertical-align:middle}
+#mission12 .desk15 .dot14.up14 {background:#74e9af;box-shadow:0 0 8px #80eaba55}
+#mission12 .desk15 .quick15 button {overflow-wrap:anywhere}
+#mission12 .desk15 .band15>div,#mission12 .desk15 .side15 {min-width:0}
+#mission12 .desk15 .status18>div.tags18>span>span {display:inline}
+#mission12 .desk15 .event15 small + b {display:block}
+#mission12 .desk15 .roll15 article:only-child {min-height:44px}
+#mission12 .desk15 .health14,#mission12 .desk15 .h140,#mission12 .desk15 .a141 {color:#81dabc}
+#mission12 .desk15 .bar14 button {flex-shrink:0}
+#dlg14 .boardGo {background:#cafa78;color:#142331;border-color:#cafa78}
+#dlg14 [role="alert"]:not(:empty) {padding:8px 0}
+#dlg14 input[type="file"] {cursor:pointer}
+.wl-board-toast {
+ position:fixed; z-index:9999; bottom:22px; left:50%; transform:translateX(-50%);
+ padding:11px 20px; border-radius:8px; border:1px solid #527d66; background:#183933;
+ color:#d5ff9b; box-shadow:0 12px 36px #0005; font:600 14px/1.35 "Segoe UI",sans-serif;
+ max-width:80vw; overflow-wrap:anywhere; pointer-events:none
+}
+.wl-board-toast.warn-board {background:#482a25;color:#ffd2af;border-color:#874f3e}
+@media (max-width:560px) {
+ #mission12 .desk15 .band15 {gap:8px}
+ #mission12 .desk15 .band15>div:nth-child(n+3) {padding-left:6px}
+ #mission12 .desk15 .profile15,#mission12 .desk15 .columns15 {grid-template-columns:minmax(0,1fr)}
+ #mission12 .desk15 .top15 select {max-width:78vw}
+ #mission12 .desk15 .person15 {grid-template-columns:minmax(0,1fr) auto}
+ #mission12 .desk15 .person15 .bar14 {grid-column:2}
+ #mission12 .desk15 .person15 .bar14 button {padding:7px}
+}

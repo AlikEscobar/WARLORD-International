@@ -1,0 +1,136 @@
+﻿WARLORD 0.26.3  |  International · Test mit deiner Gilde
+
+Zum Verbinden mit Star Citizen direkt zu Abschnitt 5 gehen.
+Für den ersten Flottentest zu zweit geht auch der Übungsmodus ohne Spiel.
+Alle brauchen Version 0.26.3. Keine alten Codes oder Serverdateien verwenden. Nur vertraute Mitspieler einladen.
+Alle zugelassenen Spieler können die Meldungen und Befehle der Flotte lesen.
+Die Spieltelemetrie und die Passphrase bleiben auf dem eigenen PC.
+
+Sprache wählen
+
+Beim ersten Start ist Englisch eingestellt. Eine bereits gespeicherte Auswahl
+bleibt erhalten. Über die Flagge oben kannst du die Sprache jederzeit wechseln.
+Auf kleinen Bildschirmen innerhalb der Liste scrollen. Jeder Spieler sieht
+vorgegebene Befehle und Meldungen in seiner Sprache. Eigene Texte, Spieler-
+und Gruppennamen bleiben so erhalten, wie sie eingegeben wurden.
+
+1. Alle starten
+
+ZIP vollständig in einen neuen Ordner entpacken. Alte Version schließen.
+Windows x64 → Start.cmd doppelt anklicken. Linux → im Ordner bash start.sh ausführen.
+Terminal offen lassen. Öffnet sich der Browser nicht, die lokale Adresse aus
+dem Terminal auf demselben PC öffnen. Diese Adresse niemals weitergeben.
+Sprache oben wählen, Spielnamen eingeben und „Übung ohne Spieltelemetrie“ aktivieren.
+
+2. Genau ein Spieler gründet die Flotte
+
+„Flotte gründen“ wählen, Einsatz benennen und die erreichbare IP mit Port eintragen.
+Im selben Heimnetz die LAN-Adresse des Kontakt-PCs verwenden. Für das Internet
+die öffentliche Adresse am Router nachsehen. Die vorgeschlagene Adresse kann
+eine private LAN-Adresse sein und ist dann für Freunde im Internet ungeeignet.
+
+Beispiel für das Format einer IPv4-Adresse mit Port        192.168.1.25:47839
+Beispiel für das Format einer IPv6-Adresse mit Port        [2001:db8::25]:47839
+Beispiele durch deine eigene Adresse ersetzen.
+
+Für IPv4 muss der Kontakt-PC über TCP 47839 erreichbar sein. Bei einem Router
+ggf. genau diesen TCP-Port auf denselben Port des PCs weiterleiten. Bei IPv6
+die globale Adresse des PCs nutzen und nur den Flottenport gezielt freigeben.
+Lokale Web- und Spielports bleiben privat. Keine Firewall abschalten.
+Gäste brauchen keine Portfreigabe. Bei Provider-NAT ohne eingehenden Weg sollte
+ein anderer erreichbarer Spieler gründen. Alte Freigaben für 47831 und 47833
+werden von WARLORD nicht gebraucht.
+
+3. Einladen und zulassen
+
+FleetCom öffnet „Einladen“ und klickt auf „Kopieren“. Den gesamten WL26-Text
+privat genau einem Spieler schicken. Für jeden weiteren Spieler eine neue
+Einladung erzeugen. Sie gilt 15 Minuten und enthält die Kontaktadressen.
+Gast wählt „Flotte beitreten“, fügt den Text ein und tritt bei.
+Vor der Zulassung die angezeigte Geräte-ID im Sprachchat vergleichen.
+FleetCom schließt das Einladungsfenster. Links unter „Bewerbungen“ auf den
+Spieler klicken und nach dem ID-Vergleich aufnehmen. Der Spieler erscheint
+oben im Personalpool. Ein manuell angelegter Name ist nur ein Platzhalter.
+Auch bei gleichem Namen bekommt ein Gast erst nach der Zuweisung seine Rolle.
+
+4. Flottenleitung und Panorama testen
+
+Wähle dein Flaggschiff. Alternativ kannst du ein Schiff aus den Ressourcen
+in die Mitte ziehen. FleetCom erhält automatisch die Brücke. Unter „Vorlagen“
+kannst du eine vorbereitete Flotte laden oder eine alte JSON-Vorlage importieren.
+„Als Vorlage speichern“ sichert Gruppen, Technik und Arbeitsplätze ohne Spieler.
+
+„Begleitschiff“ legt ein einzelnes Schiff mit eigener Besatzung an. Über das
+Plus am Schiff fügst du eine untergeordnete Gruppe hinzu. Ziehe eine Gruppe
+am Griff zwischen zwei Zeilen oder auf den Kopf eines anderen Schiffs.
+Spieler, Schiffe und Fahrzeuge kommen aus dem Pool links. Ziehe Spieler auf
+eine Gruppe oder ein Schiff und wähle den Arbeitsplatz. Ein Klick geht auch.
+
+Test zu zweit auf der Idris-M
+1. Ziehe deinen Mitspieler auf die Idris-M und weise ihm „Techniker“ zu.
+2. Trage am oberen Rand das Flottenziel ein. Öffne den „Gruppenauftrag“
+   der Idris-M und gib einen zweiten Auftrag an die Crew.
+3. In „Gruppenleitung“ die Idris-M und den Techniker wählen. Frist 30 Sekunden
+   setzen und einen persönlichen Befehl senden.
+4. Der Techniker bestätigt unter „Mitglied“ und meldet „AFK“ für zehn Minuten,
+   dann „Munition knapp“. Im HUD bleiben die Meldung und der Timer sichtbar.
+5. Über HUD → Einsatz siehst du die aktuelle Gruppe. Demo zeigt Beispieldaten.
+   Unter Windows das separate HUD einschalten. Monitor, Größe, Deckkraft und
+   X/Y werden lokal gespeichert. Unter Linux „Browseransicht“ verwenden.
+   Ein externes Fenster kann im exklusiven Vollbild verdeckt werden.
+
+Spielerprofile zeigen die aktuelle Sitzung. Meldungen zum Zustand kommen vom
+Spieler. Hunger, Durst und andere Messwerte sieht nur der jeweilige Spieler.
+
+5. Star Citizen verbinden
+
+1. Star Citizen öffnen. Unter Options → Comms, FOIP, VR & Head Tracking
+   die beiden Einstellungen einzeln prüfen.
+   Local Services Access → Local Only
+   Game Telemetry → Yes
+2. Die aktuelle Game Telemetry Passphrase im Spiel kopieren. In WARLORD
+   auf der Startseite oder unter „Mein Bereich“ einfügen. Wenn gewünscht
+   „In Windows speichern und beim Start verbinden“ aktivieren. Dann
+   „Verbinden“ anklicken oder Enter drücken. Nichts ins Terminal eingeben.
+3. Sobald „Live“ erscheint, kommen Spieldaten an. Im Spielmenü kann der
+   Spielername noch fehlen. In die Spielwelt gehen und auf den Namen warten.
+   WARLORD setzt den Spielnamen automatisch ein, auch wenn vorher ein
+   anderer Name im Feld stand. Prüfe den Namen über der Schaltfläche und
+   wähle „Flotte gründen“ oder „Flotte beitreten“. Für einen Live-Einsatz
+   lassen alle Spieler „Übung ohne Spieltelemetrie“ ausgeschaltet.
+   Im Übungsmodus kannst du deinen Namen selbst eingeben.
+
+Nur nach erfolgreichem Empfang und mit deinem Haken speichert WARLORD die
+Passphrase in der Windows-Anmeldeinformationsverwaltung. „Spiel trennen“
+stoppt den Empfang. „Löschen“ entfernt den gespeicherten Code. Unter Linux
+gilt die Passphrase nur bis zum Beenden. Sie gehört weder in den Chat noch
+in den Einladungscode.
+
+Wenn es hakt, auf „Diagnose“ gehen. „Status kopieren“ enthält weder Namen
+noch Passphrase. Nur diesen Status weitergeben.
+NO_SERVICE / UNAVAILABLE → Spiel und die beiden Einstellungen prüfen.
+UNAUTHENTICATED → Aktuellen Code neu kopieren und verbinden.
+NO_FRAMES / STREAM_ENDED → Der Empfang wird automatisch neu gestartet.
+GRPC_IMPORT / PROTOBUF_IMPORT → ZIP vollständig in neuen Ordner entpacken.
+Für die Spieltelemetrie keine Ports am Router freigeben.
+
+6. Ausfall testen
+
+Die ersten fünf Spieler einschließlich Gründer werden feste Vertrauensrechner.
+Drei müssen automatisch bestätigen. Bitte zuerst verlässliche Leute aufnehmen.
+Oben auf „P2P“ klicken. Ein zweiter dieser Spieler muss „Kontakt-PC werden“ wählen und
+ebenfalls erreichbar sein. Kontrolliert vor dem Test auf allen PCs die Anzahl
+erreichbarer Kontakte. FleetCom ernennt eine Vertretung. Fällt FleetCom aus,
+kann sie nach 30 Sekunden übernehmen. Ohne Vertretung vorher absprechen,
+wer klickt. Nach einem Verbindungsabbruch kann der ursprüngliche FleetCom im
+selben Prozess zurückkehren. Ein Neustart erzeugt eine neue Identität.
+
+Wenn die Mehrheit fehlt oder eine Freigabe hängen bleibt, keine alten Befehle
+als aktuell behandeln. Im Zweifel eine neue Flotte gründen. Zum Beenden
+„Mein Bereich“ → „Flotte verlassen“ wählen und das Terminal mit Strg+C stoppen. Eventuell eingerichtete
+Portfreigaben anschließend entfernen.
+
+Nur lokaler Funktionstest → Windows Start.cmd --test oder Linux bash start.sh --test
+Ein PASS prüft weder die Internetverbindung noch das Spiel.
+Bei Problemen den Organisator privat kontaktieren. Keine Codes mitsenden.
+Inoffizielles, kostenloses Projekt ohne Unterstützung durch RSI oder CIG.

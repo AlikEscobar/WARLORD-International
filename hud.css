@@ -1,0 +1,94 @@
+/* Panorama is a local monitor preview. Keep its positioning isolated from the planner. */
+#wlPanorama {
+  --p-ice:#91e2ff; --p-soft:#b1c6d9; --p-line:#324b5f; --p-lime:#bdf676;
+  color-scheme:dark; color:#f3f9ff; background:#0e1e2d;
+  border:1px solid #3c596f; border-radius:14px; padding:0;
+  width:min(1130px,96vw); max-width:96vw; max-height:96vh;
+  font:500 14px/1.35 Inter,"Segoe UI",sans-serif;
+  overflow:auto; margin:auto; position:fixed; top:0; bottom:0; left:0; right:0; box-shadow:0 12px 70px #000b;
+}
+#wlPanorama [hidden]{display:none!important}
+#wlPanorama *{box-sizing:border-box}
+#wlPanorama button,#wlPanorama select,#wlPanorama input {
+  font:inherit; font-size:13px; letter-spacing:0; color:#ecf6ff;
+  background:#132c3e; border:1px solid #39556b; border-radius:6px; padding:8px 11px; line-height:1.35;
+}
+#wlPanorama button {cursor:pointer; font-weight:700; white-space:normal; justify-content:center}
+#wlPanorama button:hover:not(:disabled){filter:brightness(1.13);border-color:#90c7de}
+#wlPanorama :focus-visible{outline:2px solid var(--p-ice);outline-offset:2px}
+#wlPanorama button:disabled{opacity:.55;cursor:default}
+#wlPanorama .ph-head,#wlPanorama .ph-bar,#wlPanorama .ph-tools,#wlPanorama .ph-tabs {
+  display:flex; align-items:center; gap:10px; flex-wrap:wrap;
+}
+#wlPanorama .ph-head{
+  background:linear-gradient(115deg,#18334a,#102334);
+  padding:13px 20px; border-bottom:1px solid var(--p-line);
+}
+#wlPanorama .ph-head strong {font-size:19px; margin-right:auto}
+#wlPanorama .ph-head strong::before{content:"";display:inline-block;width:3px;height:1em;background:var(--p-ice);margin-right:10px;vertical-align:-2px}
+#wlPanorama .ph-tabs {background:#081522;border-radius:8px;padding:3px;gap:3px}
+#wlPanorama .ph-tabs button {color:#b4cadb;border-color:transparent;background:transparent;padding:6px 12px}
+#wlPanorama .ph-tabs [aria-pressed=true] {color:var(--p-lime);background:#223e38;border-color:#44634d}
+#wlPanorama .ph-close{background:transparent;color:var(--p-soft);border-color:transparent;font-size:23px;padding:0 7px}
+#wlPanorama .ph-main{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(325px,1fr);gap:22px;padding:19px 21px}
+#wlPanorama .ph-left {min-width:0;align-self:center}
+#wlPanorama .ph-zone {
+  position:relative; isolation:isolate; display:grid; place-items:center; width:100%;
+  box-shadow:0 0 0 1px #365164; border-radius:5px; overflow:hidden;
+  background:
+    linear-gradient(#85c7ef0b 1px,transparent 1px) center/30px 30px,
+    linear-gradient(90deg,#85c7ef0b 1px,transparent 1px) center/30px 30px,
+    radial-gradient(ellipse at 42% 60%,#183648,#091929 80%);
+}
+#wlPanorama .ph-zone::before {
+  content:""; position:absolute; inset:0; z-index:-1;
+  background:linear-gradient(transparent calc(50% - .5px),#8eccf326 50%,transparent calc(50% + .5px)),
+   linear-gradient(90deg,transparent calc(50% - .5px),#8eccf326 50%,transparent calc(50% + .5px));
+}
+#wlPanorama canvas {
+  cursor:grab; display:block; position:absolute; max-width:none; max-height:none;
+  user-select:none; touch-action:none; box-shadow:0 6px 18px #0005;
+}
+#wlPanorama canvas:active{cursor:grabbing}
+#wlPanorama .ph-dim{font:12px "DM Mono",monospace;color:var(--p-ice);margin:12px 0 4px}
+#wlPanorama .ph-tip,#wlPanorama .ph-info{color:var(--p-soft);font-size:12px}
+#wlPanorama .ph-placeholder{color:var(--p-soft)}
+#wlPanorama .ph-form{align-self:center;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 10px}
+#wlPanorama .ph-select{margin:0;color:var(--p-soft);font-size:12px}
+#wlPanorama .ph-select select{background:#091824;width:100%;margin-top:5px;display:block;cursor:pointer}
+#wlPanorama .ph-select[hidden]+.ph-select{grid-column:1/-1}
+#wlPanorama .ph-adjust{display:grid;grid-column:1/-1;align-items:center;grid-template-columns:1fr minmax(54px,1.15fr) 70px 16px;gap:9px}
+#wlPanorama .ph-adjust span {min-width:0; font-size:12px; color:var(--p-soft);overflow-wrap:anywhere}
+#wlPanorama .ph-adjust input{width:100%;min-width:0;background:#091824;padding:7px 4px}
+#wlPanorama input[type=number]{font-variant-numeric:tabular-nums;text-align:right}
+#wlPanorama input[type=range]{accent-color:var(--p-lime);cursor:pointer;padding:0;background:transparent;border:0}
+#wlPanorama .ph-tools{grid-column:1/-1;justify-content:space-between;border-top:1px solid var(--p-line);padding-top:15px}
+#wlPanorama .ph-tools button{border-color:transparent;color:var(--p-ice);background:transparent;padding-left:0}
+#wlPanorama .ph-save{font-size:12px; color:#a0d7c6}
+#wlPanorama .ph-bar{padding:14px 20px;border-top:1px solid var(--p-line);background:#0b1926}
+#wlPanorama .ph-info {flex:1; min-width:min(100%,150px)}
+#wlPanorama .ph-main-btn{background:var(--p-lime);color:#182a1c;border-color:var(--p-lime)}
+#wlPanorama .ph-stop{background:#3f242a;color:#ffb5a9;border-color:#87514f}
+/* Focus mode for a second display. The input controls stay outside the canvas. */
+#wlPanorama.ph-focus {
+  display:grid; grid-template-rows:auto minmax(0,1fr) auto; border:0; border-radius:0;
+  width:100vw;max-width:100vw;height:100vh;max-height:100vh;
+}
+#wlPanorama.ph-focus .ph-form,#wlPanorama.ph-focus .ph-dim,#wlPanorama.ph-focus .ph-tip{display:none}
+#wlPanorama.ph-focus .ph-main,#wlPanorama.ph-focus .ph-left,#wlPanorama.ph-focus .ph-zone {
+  display:block; width:100%;height:100%;padding:0; min-height:0;
+}
+#wlPanorama.ph-focus .ph-zone{border-radius:0;background:#050d15;box-shadow:none}
+#wlPanorama.ph-focus .ph-zone::before{display:none}
+#wlPanorama.ph-focus .ph-placeholder{display:block;text-align:center;padding:24px}
+@media (max-width:835px){
+  #wlPanorama .ph-main{grid-template-columns:1fr;gap:18px;padding:14px}
+  #wlPanorama .ph-head,#wlPanorama .ph-bar{padding:10px 14px}
+  #wlPanorama .ph-adjust{grid-template-columns:1fr 1.6fr 72px 16px;gap:7px}
+}
+@media (max-width:440px){
+  #wlPanorama .ph-tabs{order:3;flex:0 0 100%;justify-content:center}
+  #wlPanorama .ph-adjust{grid-template-columns:minmax(55px,1fr) minmax(55px,1fr) 66px 16px}
+}
+
+#wlPanorama:not(.ph-focus) .ph-zone {max-height:calc(96vh - 211px)}

@@ -1,0 +1,5 @@
+# Optional Game Telemetry dependencies for source installs with CPython 3.9-3.14.
+# Training uses only the Python standard library and local OpenSSL.
+grpcio==1.78.2
+protobuf==5.29.6
+typing-extensions==4.16.0

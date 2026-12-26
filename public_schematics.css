@@ -1,0 +1,52 @@
+/* WARLORD role cards. The mark matches the currently selected unit notation. */
+.wlSchema {
+  --signal: #78d5ff;
+  --mist: #2a83c744;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: clamp(92px,15vh,185px);
+  border: 1px solid #335168;
+  border-radius: 7px;
+  color: var(--signal);
+  background:
+    radial-gradient(circle closest-side at center, var(--mist), transparent 118%),
+    linear-gradient(#345c781f 1px, transparent 1px) center / 20px 20px,
+    linear-gradient(90deg, #345c781f 1px, transparent 1px) center / 20px 20px,
+    linear-gradient(124deg, #10293d, #071522 74%);
+}
+.wlSchema.wlGround { --signal: #8cebc8; --mist: #167c704f; }
+.wlSchema::before,.wlSchema::after {
+  content: "";
+  position: absolute;
+  height: 7px;
+  width: 27px;
+  transform: skewX(-26deg);
+  background: repeating-linear-gradient(90deg, currentColor 0 4px, transparent 4px 8px);
+  opacity: .53;
+}
+.wlSchema::before { top: 11px; left: 13px; }
+.wlSchema::after { bottom: 11px; right: 13px; }
+.wlSchema .wlDial,.wlSchema .wlMark {
+  position:absolute;
+  top:0;left:0;bottom:0;right:0;
+  margin:auto;
+  width:66%;
+  height:92%;
+  color:var(--signal);
+  pointer-events:none;
+}
+.wlSchema .wlMark { width:42%; height:43%; display:grid; place-items:center; }
+.wlSchema .wlMark svg { position:absolute; top:0;left:0;bottom:0;right:0; width:100%; height:100%; color:var(--signal); filter:drop-shadow(0 0 8px var(--mist)); }
+.photo .wlSchema.photo8 { isolation:auto; }
+.photo .wlSchema.photo8 .wlDial,.photo .wlSchema.photo8 .wlMark { bottom:12%; height:78%; }
+.photo .wlSchema.photo8 .wlMark { height:36%; }
+.photo .wlSchema.photo8 + b {
+  max-width:calc(100% - 1.4em);
+  white-space:nowrap;
+  text-overflow:ellipsis;
+  overflow:hidden;
+}

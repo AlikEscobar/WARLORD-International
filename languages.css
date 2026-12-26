@@ -1,0 +1,37 @@
+/* A body-level popup stays outside the horizontal fleet toolbar and its overflow. */
+select#lang[hidden]{display:none!important}
+#lang9,#root nav #lang9{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;gap:6px;border:1px solid #37526a;border-radius:6px;background:#142b40;color:#eff8ff;padding:7px 8px;cursor:pointer;line-height:1;font-size:12px;font-weight:650;min-height:31px;letter-spacing:.03em}
+#lang9[aria-expanded=true],#root nav #lang9[aria-expanded=true],#lang9:hover,#root nav #lang9:hover{background:#23415b;border-color:#65c7bb}
+#lang9 .wlFlag,#root nav #lang9 .wlFlag,#wlLocaleMenu .wlFlag{width:21px;height:14px;min-width:21px;border-radius:2px;box-shadow:0 0 0 1px #ffffff18;margin:0;padding:0;display:block}
+#lang9>svg:last-child{color:#b4cadf}
+#wlLocaleMenu,#wlLocaleMenu *{box-sizing:border-box}
+#wlLocaleMenu{position:fixed;display:block;z-index:2147483600;background:#112437;color:#f5fbff;border:1px solid #405971;border-radius:11px;width:min(246px,calc(100vw - 20px));padding:6px;overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;box-shadow:0 16px 42px #020a16a6;scrollbar-width:thin;scrollbar-color:#41617a transparent;font-family:Inter,"Segoe UI",sans-serif;font-size:14px}
+#wlLocaleMenu .wlLangTitle{padding:7px 10px 10px;border-bottom:1px solid #304658;color:#98b7cf;margin:0 0 4px;line-height:1.2;font-size:12px;font-weight:650}
+#wlLocaleMenu button{width:100%;margin:0;min-height:36px;border:1px solid transparent;border-radius:6px;display:grid;grid-template-columns:22px minmax(0,1fr) 16px;justify-content:initial;align-items:center;gap:11px;padding:7px 10px;background:transparent;color:#e3effb;text-align:left;white-space:normal;line-height:1.28;font-family:inherit;font-weight:550;font-size:14px;cursor:pointer}
+#wlLocaleMenu button span{display:block;min-width:0;overflow-wrap:anywhere;letter-spacing:normal;color:inherit;text-transform:none;font:inherit}
+#wlLocaleMenu button:hover{background:#213d56;color:white}
+#wlLocaleMenu button[aria-checked=true]{background:#193e42;color:#8ff2d2}
+#wlLocaleMenu button:focus-visible,#lang9:focus-visible{outline:2px solid #6be7dc;outline-offset:-2px}
+html:lang(zh) body,html:lang(zh) #wlLocaleMenu button:lang(zh),#wlLocaleMenu button:lang(zh){font-family:Inter,"Microsoft YaHei UI","Noto Sans CJK SC",sans-serif}
+html:lang(ja) body,#wlLocaleMenu button:lang(ja){font-family:Inter,"Yu Gothic UI","Meiryo","Noto Sans CJK JP",sans-serif}
+#root nav #symbols9.menu9>div{display:block;overflow:auto;max-height:calc(100vh - 100px)}
+#root nav #symbols9.menu9>div button{display:flex;width:100%}
+@media(min-width:1211px) and (max-width:1530px){#root nav #lang9 span{display:none}}
+/* Translated actions may take more room than the English labels. The
+   language picker remains reachable even with a wide desktop planning grid. */
+#root nav{height:auto;min-height:56px;flex-wrap:wrap}
+#root nav>.tabs15{height:auto;min-height:50px;flex:none}
+#root nav>.tabs15 button{min-height:46px}
+#root nav>button,#root nav>.menu9{flex-shrink:0}
+#root nav #lang9>svg:first-child{margin:0}
+@media(max-width:1210px){
+  #root nav{position:sticky;left:0;max-width:calc(100vw - 18px);min-height:48px;align-content:center;row-gap:2px}
+  #root nav>.tabs15{min-height:39px}
+  #root nav>.tabs15 button{min-height:39px}
+  #root nav #lang9 span{display:none}
+}
+@media(max-width:760px){
+  #root nav>.tabs15{width:100%;margin-left:0;flex-wrap:wrap}
+  #root nav #lang9{order:-2;margin-left:2px}
+  #root nav>.tabs15{order:-1;width:calc(100% - 85px)}
+}

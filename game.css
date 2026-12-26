@@ -1,0 +1,29 @@
+.scPanel{display:grid;align-content:start;gap:10px;min-width:0}
+.scPanel [hidden]{display:none!important}
+.scPanel .scTop,.scPanel .scActions,.scPanel .scSaved{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:7px}
+.scPanel .scTop h3{margin:0;color:#f6fafc;font-size:16px;font-weight:650}
+.scPanel .scBadge{color:#ffd494;background:#342e26;border-radius:12px;padding:4px 10px;font-size:12px}
+.scPanel .scGood{color:#93fbdc;background:#133e37}
+.scPanel .scBad{color:#ffb5b1;background:#462831}
+.scPanel .scGuide{color:#bdcfe1;font:inherit;font-size:13px;line-height:1.55}
+.scPanel .scGuide b{display:block;color:#e3eff7;font-weight:550}
+.scPanel .scInput{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center}
+.scPanel .scInput input{width:100%;margin:0;min-width:0;padding:10px;background:#081726;color:white;font:inherit;font-size:14px;border:1px solid #406078;border-radius:7px}
+.scPanel button{display:inline-flex;justify-content:center;align-items:center;white-space:normal;line-height:1.25}
+.scPanel .scButton{min-height:39px;background:#153e4c;border:1px solid #417889;color:#deffff;padding:9px 13px;font-size:14px}
+.scPanel .scTiny{padding:6px 9px;font-size:12px;color:#ceeffe}
+.scPanel .scMismatch,.scPanel .scStatus,.scPanel .scError{font:inherit;font-size:13px;line-height:1.45;color:#ffda90;overflow-wrap:anywhere}
+.scPanel .scMismatch button{margin-left:7px}
+.scPanel .scError{color:#ffaba5}
+.scPanel label.scSave{display:flex;align-items:center;margin:0;cursor:pointer;line-height:1.4;font-size:13px;color:#dcc}
+.scPanel .scSave input{cursor:pointer;display:inline;margin:0 8px 0 0;width:16px;height:16px;flex-shrink:0;accent-color:#69e8c8}
+.scPanel .scSave span{color:#cee1ef}
+.scPanel .scStats{display:grid;grid-template-columns:repeat(4,1fr);gap:7px}
+.scPanel .scStats small,.scPanel .scSaved small,.scPanel .scActions span,.scPanel .scDiag{font:inherit;font-size:12px;letter-spacing:normal;color:#a6c2d7;overflow-wrap:anywhere}
+.scPanel .scStats b{display:block;color:white;font-size:17px}
+.scPanel .scName{color:#7df3ce;overflow-wrap:anywhere}
+.scPanel .scDiag{display:block;border-top:1px solid #28465c;padding-top:8px}
+.scPanel .scDiag summary{cursor:pointer;color:#a7d6ef;display:list-item;padding:2px 0;font-size:12px;background:none;border:0}
+.scPanel .scDiag code{display:block;color:#bfdfef;line-height:1.5;user-select:all;white-space:normal;margin:9px 0}
+.wlCols .scPanel{margin-top:10px}
+@media(max-width:570px){.scPanel .scInput{grid-template-columns:1fr}}
